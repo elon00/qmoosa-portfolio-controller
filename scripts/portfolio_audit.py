@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 QMOOSA GLOBAL REPOSITORY AUTONOMOUS ENGINEERING SYSTEM
 Portfolio Audit Controller & Inventory Engine
@@ -7,15 +6,15 @@ Author: Martin Luther (elon00)
 Architecture: QAPES (QMOOSA Autonomous Portfolio Engineering System)
 """
 
-import os
-import sys
 import json
-import time
-import urllib.request
-import urllib.error
+import os
 import subprocess
-from pathlib import Path
+import sys
+import time
+import urllib.error
+import urllib.request
 from datetime import datetime, timezone
+from pathlib import Path
 
 OWNER = os.getenv("GITHUB_OWNER", "elon00")
 OUTPUT = Path("reports")
@@ -210,7 +209,7 @@ def main():
         
     print("\n" + "=" * 70)
     print(f"Inventory Complete: {len(inventory)} accessible owned repositories.")
-    print(f"Categories Breakdown:")
+    print("Categories Breakdown:")
     for cat, count in sorted(cat_counts.items(), key=lambda x: x[1], reverse=True):
         print(f"  - {cat:<24}: {count} repos")
     print(f"Evidence Persisted: {target_json}")
