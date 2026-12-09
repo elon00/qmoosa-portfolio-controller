@@ -1,10 +1,10 @@
-# -*- coding: utf-8 -*-
 """
 REA: Reverse Engineer Anything Analysis Subsystem
 Reference: https://github.com/morluto/rea
 """
-import time
 import json
+import time
+
 
 class REARuntimeAnalyzer:
     def __init__(self, root_dir: str):
